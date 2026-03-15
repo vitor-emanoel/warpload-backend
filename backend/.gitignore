@@ -1,0 +1,22 @@
+# Ambiente virtual — nunca sobe (centenas de MB)
+venv/
+
+# Arquivos baixados pelos usuários — nunca sobe
+downloads/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variáveis de ambiente secretas
+.env
+.env.local
+
+# FFmpeg (se copiou o .exe para a pasta)
+ffmpeg.exe
+ffprobe.exe
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
